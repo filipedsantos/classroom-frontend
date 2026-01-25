@@ -1,4 +1,3 @@
-
 export type Subject = {
   id: number;
   name: string;
@@ -67,9 +66,9 @@ export interface UploadWidgetProps {
 }
 
 export enum UserRole {
-  STUDENT = "student",
-  TEACHER = "teacher",
-  ADMIN = "admin",
+  STUDENT = 'student',
+  TEACHER = 'teacher',
+  ADMIN = 'admin',
 }
 
 export type User = {
@@ -100,7 +99,7 @@ export type ClassDetails = {
   id: number;
   name: string;
   description: string;
-  status: "active" | "inactive";
+  status: 'active' | 'inactive';
   capacity: number;
   courseCode: string;
   courseName: string;
